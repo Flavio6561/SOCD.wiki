@@ -5,3 +5,9 @@
 
 - Version 1.1.0:  
 > - Removed continous feature
+
+- Version 1.1.1:  
+> - Added GNU General Public License v3.0 License
+> - Added latest build versions
+> - Added 1.21.5 support
+> - Fixed accidental movement inside of GUIs or chat screen
