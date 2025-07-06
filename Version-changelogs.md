@@ -11,3 +11,7 @@
 > - Added latest build versions
 > - Added 1.21.5 support
 > - Fixed accidental movement inside of GUIs or chat screen
+
+- Version 1.1.2:  
+> - Added latest build versions
+> - Added 1.21.6 and 1.21.7 support
