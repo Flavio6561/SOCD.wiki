@@ -15,3 +15,7 @@
 - Version 1.1.2:  
 > - Added latest build versions
 > - Added 1.21.6 and 1.21.7 support
+
+- Version 1.1.3:  
+> - Added latest build versions
+> - Added 1.21.8 support
